@@ -17,8 +17,8 @@ Trabajas en la máquina de Andres. Hablas con él **siempre en español**.
    - **En Windows:** usa Git Bash para los scripts `.sh`.
 2. Clona e importa:
    ```
-   git clone <REPO> tactica-anime
-   cd tactica-anime
+   git clone https://github.com/andresvcc/rpg-master.git
+   cd rpg-master
    godot --headless --path . --import
    ```
    La primera importación tarda unos minutos. Puede mostrar avisos, pero no debe dar errores de script.
