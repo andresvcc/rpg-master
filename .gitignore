@@ -1,0 +1,12 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+# compilados
+/build/
+../build/
+# capturas de las pruebas
+/out/
+*.tmp
+.DS_Store
+Thumbs.db
