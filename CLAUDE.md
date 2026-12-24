@@ -103,6 +103,11 @@ Pendiente cuando Andres apruebe el aspecto:
 - Comprobar que la versión web carga.
 - Pasarle los zips.
 
+## Versión de Roblox
+
+`roblox/` es el mismo juego en Luau (guía en `roblox/README.md`). Si cambias reglas o datos en `core/`, llévalos también
+allí y pasa `lune run pruebas/comparar`. Tras tocar `roblox/src`, rehaz `Tactica.rbxl` con `rojo build`.
+
 ## Normas de código
 
 - Comentarios y nombres en español, como el resto del proyecto.

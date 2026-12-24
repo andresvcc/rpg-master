@@ -1,0 +1,5 @@
+std = "roblox"
+exclude = ["pruebas/*"]
+
+[lints]
+mixed_table = "allow"
