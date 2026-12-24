@@ -1,0 +1,41 @@
+{
+  "name": "Tactica",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Tactica": { "$path": "src/shared" },
+      "Remotos": {
+        "$className": "Folder",
+        "Pedir": { "$className": "RemoteEvent" },
+        "Aviso": { "$className": "RemoteEvent" }
+      }
+    },
+    "ServerScriptService": {
+      "Servidor": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "$properties": { "DevComputerMovementMode": "Scriptable", "DevTouchMovementMode": "Scriptable" },
+      "StarterPlayerScripts": {
+        "Cliente": { "$path": "src/client" }
+      }
+    },
+    "Players": {
+      "$properties": { "CharacterAutoLoads": false }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": false }
+    },
+    "Lighting": {
+      "$properties": {
+        "Technology": "ShadowMap", "ClockTime": 14.2, "GeographicLatitude": 28, "Brightness": 2.4,
+        "Ambient": [0.52, 0.48, 0.56], "OutdoorAmbient": [0.6, 0.57, 0.63],
+        "ColorShift_Top": [1, 0.93, 0.8], "EnvironmentDiffuseScale": 0.3, "EnvironmentSpecularScale": 0.2,
+        "ShadowSoftness": 0.35, "ExposureCompensation": 0
+      },
+      "Color": {
+        "$className": "ColorCorrectionEffect",
+        "$properties": { "Saturation": 0.08, "Contrast": 0.04 }
+      }
+    }
+  }
+}

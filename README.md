@@ -87,6 +87,9 @@ anima los eventos devueltos. En red, la acción se enviaría al servidor, que ej
 lógica (portada a TypeScript) y difundiría los eventos. `to_dict()/from_dict()` serializan el
 estado completo a JSON, y el RNG xorshift32 da la misma secuencia en cualquier lenguaje.
 
+## Versión de Roblox
+Está en [`roblox/`](roblox/README.md): el archivo `Tactica.rbxl` se abre directamente en Roblox Studio.
+
 ## Comandos útiles
 ```
 godot --path .                                                    # jugar
